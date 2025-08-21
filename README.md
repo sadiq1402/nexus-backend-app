@@ -8,11 +8,6 @@ _The complete backend service for the Nexus social media platform._
 -   [Tech Stack](#tech-stack)
 -   [Installation](#installation)
 -   [Configuration](#configuration)
--   [Running the Server](#running-the-server)
--   [API Endpoints](#api-endpoints)
--   [Database Schema](#database-schema)
--   [Contributing](#contributing)
--   [License](#license)
 
 ## **Features**
 
